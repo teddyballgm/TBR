@@ -158,8 +158,7 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 ### Gideon the Ninth — Tamsyn Muir
 
-**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Gideon+the+Ninth+Tamsyn+Muir) | Price: $9.99 🔔 *alert set @ $9.98*
-**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=Gideon+the+Ninth+Tamsyn+Muir)
+**Status:** Purchased — Kindle + Whispersync, $8
 
 **Predicted rating:** 7.5/10
 
