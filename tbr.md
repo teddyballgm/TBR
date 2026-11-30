@@ -152,6 +152,19 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
+### Golden Son (Red Rising Book 2) — Pierce Brown
+
+**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Golden+Son+Pierce+Brown) | Price: *not yet tracked*
+**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=Golden+Son+Pierce+Brown)
+
+**Predicted rating:** 8/10
+
+**Why it's here:** Direct continuation of Red Rising, which landed 7.5 and was dinged mainly for a slow start. That's the part book 2 doesn't have to repeat: the setup is done, so it opens inside the infiltration and moves fast. The thing you credited in book 1, the craft of building a plan to topple the system, is what the sequel is about. Brown's authorial control is clear, and Golden Son is widely regarded as the stronger of the two.
+
+**The caveat:** Still no DCC-style humor or playfulness, and it's earnest rather than satirical, so the ceiling is below the benchmark tier. Darrow is protagonist-forward, and the books lean on loving him. Betrayals and escalation are the engine, so pacing-distribution risk applies: the book is famously wrenching in its back half, which will either pay off or read as manipulative. The saga runs past five books and the later ones are reportedly weaker, so this is a bet on the series rather than a single book. Predicted half a point above book 1 because the slow-start complaint should not recur.
+
+-----
+
 ## Tier 3 — Worth Trying
 
 -----
@@ -217,19 +230,6 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 **Why it's here:** Deconstructive take on the magical-school genre with a literate, ironic register and real darkness underneath — Grossman has authorial control and a clear thesis about disillusionment and entitlement. The worldbuilding is dense and the satire of fantasy tropes has teeth, which gestures toward the profile. But it's protagonist-forward in a way DCC is not: the book lives or dies on tolerating Quentin Coldwater, whose unhappiness is the engine.
 
 **The caveat:** This is exactly the 'protagonist-forward narrative that requires you to love the main character' risk flagged in the profile — Quentin is deliberately insufferable and many readers bounce off him hard. The wit is dry and melancholic rather than savage; the satire critiques fantasy from within rather than following weirdness to coherent extremes. Closer to a literary-fiction sensibility than the Dinniman/O'Malley register.
-
------
-
-### Red Rising — Pierce Brown *(rec from Gavin)*
-
-**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Red%20rising%20Pierce%20brown) | Price: $1.99 🔔 *alert set @ $1.98*
-**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=Red+Rising+Pierce+Brown)
-
-**Predicted rating:** 6.5–7.5/10
-
-**Why it's here:** Brutal sci-fi with a stratified color-caste system and gladiatorial politics — surface-level overlap with DCC's escalating-stakes-in-a-rigged-game structure. Pierce Brown commits to his world's cruelty, which gives it some of the dark-teeth quality the profile values. But the register is operatic and earnest where DCC is satirical and self-aware, and the worldbuilding leans on heavy exposition rather than earned weirdness.
-
-**The caveat:** This is a protagonist-forward revenge arc where loving Darrow is most of the contract — exactly the mode the profile flags as risky. Tonal earnestness and YA-adjacent dramatics may read as sentimentality rather than real stakes; the satirical coherence that defines a 9/10 here isn't really what Brown is doing.
 
 -----
 
@@ -627,6 +627,7 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 ## Already Read / Removed from Queue
 
+- Red Rising — Pierce Brown. Read (Audible). Predicted 6.5–7.5 → actual 7.5. Landed 7.5/10, at the top of its 6.5–7.5 predicted range.
 - Best Served Cold — Joe Abercrombie. Read (Mostly audible). Predicted 7.5 → actual 6.5. Landed 6.5 vs predicted 7.5 — missed by a point, character-tracking issues.
 - Mother of Learning: Arc 4 — nobody103. Read (Audible). Predicted 8 → actual 8.5. Landed 8.5 vs predicted 8 — beat prediction by half a point.
 - Mother of Learning: Arc 3 — nobody103. Read (Audible). Predicted 8.5 → actual 8. Landed at 8 vs predicted 8.5 — missed by half a point.
