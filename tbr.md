@@ -220,19 +220,6 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
-### Red Rising — Pierce Brown *(rec from Gavin)*
-
-**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Red%20rising%20Pierce%20brown) | Price: $1.99 🔔 *alert set @ $1.98*
-**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=Red+Rising+Pierce+Brown)
-
-**Predicted rating:** 6.5–7.5/10
-
-**Why it's here:** Brutal sci-fi with a stratified color-caste system and gladiatorial politics — surface-level overlap with DCC's escalating-stakes-in-a-rigged-game structure. Pierce Brown commits to his world's cruelty, which gives it some of the dark-teeth quality the profile values. But the register is operatic and earnest where DCC is satirical and self-aware, and the worldbuilding leans on heavy exposition rather than earned weirdness.
-
-**The caveat:** This is a protagonist-forward revenge arc where loving Darrow is most of the contract — exactly the mode the profile flags as risky. Tonal earnestness and YA-adjacent dramatics may read as sentimentality rather than real stakes; the satirical coherence that defines a 9/10 here isn't really what Brown is doing.
-
------
-
 ### Dark Matter — Blake Crouch *(rec from Gavin)*
 
 **Status:** Purchased
@@ -627,6 +614,7 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 ## Already Read / Removed from Queue
 
+- Red Rising — Pierce Brown. Read (Audible). Predicted 6.5–7.5 → actual 7.5. Landed 7.5/10, at the top of its 6.5–7.5 predicted range.
 - Best Served Cold — Joe Abercrombie. Read (Mostly audible). Predicted 7.5 → actual 6.5. Landed 6.5 vs predicted 7.5 — missed by a point, character-tracking issues.
 - Mother of Learning: Arc 4 — nobody103. Read (Audible). Predicted 8 → actual 8.5. Landed 8.5 vs predicted 8 — beat prediction by half a point.
 - Mother of Learning: Arc 3 — nobody103. Read (Audible). Predicted 8.5 → actual 8. Landed at 8 vs predicted 8.5 — missed by half a point.

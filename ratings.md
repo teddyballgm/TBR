@@ -41,7 +41,7 @@ Deceptively small, then devastating. The magic system serves the themes rather t
 ## 7-8.5
 
 
-### Red rising — Pierce brown · 7.5/10 *(Audible)*
+### Red Rising — Pierce Brown · 7.5/10 *(Audible)*
 
 Started a bit slow - really interesting premise - lacks the humor and playfulness of DCC but I appreciate the craft in building an effort to topple the system
 
