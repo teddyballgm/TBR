@@ -625,6 +625,15 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 
 
+
+### The mustache — Carrere *(rec from Random reel)*
+
+**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=The%20mustache%20Carrere)
+
+**Why it's here:** [To be filled during triage]
+
+**The caveat:** [To be filled during triage]
+
 ## Already Read / Removed from Queue
 
 - Red Rising — Pierce Brown. Read (Audible). Predicted 6.5–7.5 → actual 7.5. Landed 7.5/10, at the top of its 6.5–7.5 predicted range.
