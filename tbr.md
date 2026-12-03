@@ -409,6 +409,20 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
+### Seveneves — Neal Stephenson *(rec from Dylan)*
+
+**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Seveneves%20Neal%20Stephenson)
+
+**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=Seveneves%20Neal%20Stephenson)
+
+**Predicted rating:** 6.5/10
+
+**Why it's here:** Hard SF with ambitious scope and dense engineering worldbuilding — the orbital mechanics and genetic-bottleneck premise are the kind of earned weirdness the profile rewards. Stephenson has authorial control and trusts the reader with technical material, which is a real match. But the register is expository and earnest, not dark-witted, and the protagonist-as-vehicle criterion is met mostly by accident — the book doesn't care about characters so much as forget about them.
+
+**The caveat:** Pacing distribution is the specific risk: the Part 3 time-jump is a structural gamble that a lot of readers feel undercuts the stakes built across the first two-thirds — the exact failure mode flagged in Known risks (Wool/Dust, Alien Clay). Bloat is also real; Stephenson's economy of craft is not DCC's. No satirical teeth here, so the ceiling against this profile is lower than the premise suggests.
+
+-----
+
 ### The Mustache — Emmanuel Carrère *(rec from Random reel)*
 
 **Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=The%20Mustache%20Emmanuel%20Carr%C3%A8re)
