@@ -152,19 +152,6 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
-### Golden Son (Red Rising Book 2) — Pierce Brown
-
-**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Golden+Son+Pierce+Brown) | Price: *not yet tracked*
-**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=Golden+Son+Pierce+Brown)
-
-**Predicted rating:** 8/10
-
-**Why it's here:** Direct continuation of Red Rising, which landed 7.5 and was dinged mainly for a slow start. That's the part book 2 doesn't have to repeat: the setup is done, so it opens inside the infiltration and moves fast. The thing you credited in book 1, the craft of building a plan to topple the system, is what the sequel is about. Brown's authorial control is clear, and Golden Son is widely regarded as the stronger of the two.
-
-**The caveat:** Still no DCC-style humor or playfulness, and it's earnest rather than satirical, so the ceiling is below the benchmark tier. Darrow is protagonist-forward, and the books lean on loving him. Betrayals and escalation are the engine, so pacing-distribution risk applies: the book is famously wrenching in its back half, which will either pay off or read as manipulative. The saga runs past five books and the later ones are reportedly weaker, so this is a bet on the series rather than a single book. Predicted half a point above book 1 because the slow-start complaint should not recur.
-
------
-
 ## Tier 3 — Worth Trying
 
 -----
@@ -627,6 +614,7 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 ## Already Read / Removed from Queue
 
+- Golden Son (Red Rising Book 2) — Pierce Brown. Read (Audible). Predicted 8 → actual 7. Landed 7/10 vs predicted 8 — missed by a point, space battles underwhelmed.
 - Red Rising — Pierce Brown. Read (Audible). Predicted 6.5–7.5 → actual 7.5. Landed 7.5/10, at the top of its 6.5–7.5 predicted range.
 - Best Served Cold — Joe Abercrombie. Read (Mostly audible). Predicted 7.5 → actual 6.5. Landed 6.5 vs predicted 7.5 — missed by a point, character-tracking issues.
 - Mother of Learning: Arc 4 — nobody103. Read (Audible). Predicted 8 → actual 8.5. Landed 8.5 vs predicted 8 — beat prediction by half a point.

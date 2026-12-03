@@ -41,7 +41,7 @@ Deceptively small, then devastating. The magic system serves the themes rather t
 ## 7-8.5
 
 
-### Golden Son — Pierce brown · 7/10 *(Audible)*
+### Golden Son — Pierce Brown · 7/10 *(Audible)*
 
 The space battles didn’t keep me as engaged as the human parts of the story (probably what nudged this from 7.5 down) - very eager to learn what happened with Mustang and Darrow’s family. Had to listen to that last chapter twice to process it
 
