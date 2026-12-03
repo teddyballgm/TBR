@@ -423,6 +423,20 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
+### The Mustache — Emmanuel Carrère *(rec from Random reel)*
+
+**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=The%20Mustache%20Emmanuel%20Carr%C3%A8re)
+
+**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=The%20Mustache%20Emmanuel%20Carr%C3%A8re)
+
+**Predicted rating:** 6/10
+
+**Why it's here:** Carrère's early novella is a tight, paranoid unraveling — a man shaves his mustache and no one notices, then no one remembers he ever had one. The economy of craft is real and the premise has the kind of internal-logic-followed-to-its-end quality that the profile rewards. Closer to Piranesi than DCC though: an identity-dissolution puzzle driven by dread rather than wit or worldbuilding.
+
+**The caveat:** This is literary psychological fiction with no genre scaffolding, no progression system, no dark humor, and no time-loop mechanics — none of the primary draws. Known risk pattern: identity-reconstruction mystery where the payoff may undershoot the setup (see Piranesi, predicted high, landed lower). The ending is divisive and leans bleak-ambiguous rather than earned-coherent.
+
+-----
+
 ## Tier 4 — Owned Backlog (Scalzi Bundle)
 
 *Owned via the John Scalzi Humble Bundle (Old Man's War & More by Tor Books, June 2026) — EPUB, no price tracking needed. Predicted ratings supplied at acquisition. Series entry points flagged per the series-entry-point rule.*
