@@ -410,6 +410,18 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
+### Last Ride (Expeditionary Force #20) — Craig Alanson
+
+**Status:** Purchased — Kindle + Whispersync, $12
+
+**Predicted rating:** 6.5/10
+
+**Why it's here:** The series finale of Expeditionary Force, bought for completion rather than as a fresh bet. Voice and the Skippy dynamic are still the draw, and a finale at least forces the long-running arcs to resolve somewhere. R.C. Bray's narration on the Whispersync audio is a real asset.
+
+**The caveat:** Your own rating note says it: the first three books were fantastic, and from Ground State onward the series turned formulaic and clearly unplanned, with a new big baddie each arc and no destination (series overall closer to 6.5/10). Nothing about book 20 changes that structural problem. Treat it as closing a loop, not as a 9/10 candidate. Also read the series before this: it is not a standalone entry point.
+
+-----
+
 ### The Mustache — Emmanuel Carrère *(rec from Random reel)*
 
 **Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=The%20Mustache%20Emmanuel%20Carr%C3%A8re)
