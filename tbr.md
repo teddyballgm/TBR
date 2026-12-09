@@ -653,6 +653,15 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 
 
+
+### The wandering inn — Pirate aba *(rec from Frank)*
+
+**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=The%20wandering%20inn%20Pirate%20aba)
+
+**Why it's here:** [To be filled during triage]
+
+**The caveat:** [To be filled during triage]
+
 ## Already Read / Removed from Queue
 
 - Golden Son (Red Rising Book 2) — Pierce Brown. Read (Audible). Predicted 8 → actual 7. Landed 7/10 vs predicted 8 — missed by a point, space battles underwhelmed.
