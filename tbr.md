@@ -436,6 +436,20 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
+### The Wandering Inn — pirate aba *(rec from Frank)*
+
+**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=The%20Wandering%20Inn%20pirate%20aba)
+
+**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=The%20Wandering%20Inn%20pirate%20aba)
+
+**Predicted rating:** 7/10
+
+**Why it's here:** Long-running LitRPG-adjacent web serial with progression mechanics and a dense, accreting world — shares DNA with He Who Fights With Monsters and DCC in the system-exploration appeal. Multi-POV structure and slice-of-life innkeeping give it tonal range the genre usually lacks, and the darker arcs have real stakes rather than pure comfort reading.
+
+**The caveat:** Serial bloat is the defining risk — this is millions of words with no editor, and the pacing distribution problem (per City of Stairs, Alien Clay) applies at scale. Leans warm and character-forward in a way that can tip into the Wizard's Guide to Defensive Baking failure mode, and the prose is functional rather than controlled — the opposite of the authorial-economy criterion.
+
+-----
+
 ## Tier 4 — Owned Backlog (Scalzi Bundle)
 
 *Owned via the John Scalzi Humble Bundle (Old Man's War & More by Tor Books, June 2026) — EPUB, no price tracking needed. Predicted ratings supplied at acquisition. Series entry points flagged per the series-entry-point rule.*
@@ -635,6 +649,7 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 **The caveat:** Low priority — a minor addendum rather than a core entry.
 
 -----
+
 
 
 
