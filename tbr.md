@@ -656,6 +656,15 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 
 
+
+### Iron gold — Pierce brown
+
+**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Iron%20gold%20Pierce%20brown)
+
+**Why it's here:** [To be filled during triage]
+
+**The caveat:** [To be filled during triage]
+
 ## Already Read / Removed from Queue
 
 - Last Ride (Expeditionary Force #20) — Craig Alanson. Read (Audible). Predicted 6.5 → actual 6.5. Landed exactly on its 6.5/10 prediction.
