@@ -668,6 +668,14 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 
 
+### Iron Gold (Red Rising Book 4) — Pierce Brown
+
+**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Iron%20Gold%20Pierce%20Brown)
+
+**Why it's here:** [To be filled during triage]
+
+**The caveat:** [To be filled during triage]
+
 ## Already Read / Removed from Queue
 
 - Golden Son (Red Rising Book 2) — Pierce Brown. Read (Audible). Predicted 8 → actual 7. Landed 7/10 vs predicted 8 — missed by a point, space battles underwhelmed.
