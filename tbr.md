@@ -438,6 +438,20 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
+### Iron Gold — Pierce Brown
+
+**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Iron%20Gold%20Pierce%20Brown)
+
+**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=Iron%20Gold%20Pierce%20Brown)
+
+**Predicted rating:** 7/10
+
+**Why it's here:** Fourth book in the Red Rising saga — a space-opera continuation that broadens to four POVs after the original trilogy's tight first-person arc. Brown has real authorial control and the worldbuilding is dense and earned, with the color-caste system doing coherent satirical work. Structurally closer to grimdark epic than to DCC's wit-forward propulsion, and the multi-POV expansion trades the trilogy's momentum for scope.
+
+**The caveat:** Not a series entry point — reading Iron Gold without Red Rising, Golden Son, and Morning Star is a non-starter, so this entry is really a vote on the trilogy first. Brown leans operatic and sentimental in a way DCC never does, and the four-POV structure in Iron Gold specifically is where fans most often cite pacing bloat. Protagonist-forward in a way that requires buying into Darrow.
+
+-----
+
 ## Tier 4 — Owned Backlog (Scalzi Bundle)
 
 *Owned via the John Scalzi Humble Bundle (Old Man's War & More by Tor Books, June 2026) — EPUB, no price tracking needed. Predicted ratings supplied at acquisition. Series entry points flagged per the series-entry-point rule.*
@@ -656,14 +670,6 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 
 
-
-### Iron gold — Pierce brown
-
-**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=Iron%20gold%20Pierce%20brown)
-
-**Why it's here:** [To be filled during triage]
-
-**The caveat:** [To be filled during triage]
 
 ## Already Read / Removed from Queue
 
