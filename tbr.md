@@ -29,6 +29,18 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
+### Operation Bounce House — Matt Dinniman
+
+**Status:** Purchased — autographed copy
+
+**Predicted rating:** 8.5/10
+
+**Why it's here:** Same author as the DCC benchmark, again following a predatory entertainment system to its ugly conclusion: Earth gamers pay to pilot war machines against a colony world. Satire with real stakes. Standalone, so no series-dilution risk.
+
+**The caveat:** Not LitRPG, and Travis Baldree narrates with Jeff Hays only as a guest, so don't expect the DCC performance if listening. A single book has less room to build its world than DCC.
+
+-----
+
 ### 11/22/63 — Stephen King
 
 **Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=11%2F22%2F63+Stephen+King) | Price: *not yet tracked*
