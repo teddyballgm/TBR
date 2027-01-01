@@ -41,7 +41,7 @@ Deceptively small, then devastating. The magic system serves the themes rather t
 ## 7-8.5
 
 
-### 11/22/63 — King · 8/10 *(Audible)*
+### 11/22/63 — Stephen King · 8/10 *(Audible)*
 
 Wonderfully crafted story - loved the way he wrestled with some of the core tensions of time travel. Could have been more points if he’d found a less cliched way through
 

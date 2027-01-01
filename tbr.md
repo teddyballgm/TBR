@@ -41,19 +41,6 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 -----
 
-### 11/22/63 — Stephen King
-
-**Kindle:** [Track on eReaderIQ](https://www.ereaderiq.com/search/?q=11%2F22%2F63+Stephen+King) | Price: *not yet tracked*
-**Library:** [Check Fulton County OverDrive](https://fulcolibrary.overdrive.com/search?query=11%2F22%2F63+Stephen+King)
-
-**Predicted rating:** 8-8.5/10
-
-**Why it's here:** Time-travel mechanics function as a real system — the reset, the "obdurate past" pushing back against change, the harmonics — and Jake learns the rules at the same rate the reader does, the same discovery-engine mechanism that makes Project Hail Mary and The Martian work. The Sadie relationship earns its emotional payoff without curdling into sentimentality. Standalone — no series-bloat risk.
-
-**The caveat:** Long (~850 pages / ~30 hrs audio) — some version of the page-count-vs-greatness ratio risk that dinged Cosmere. Tone leans more wistful and earnest than DCC's dark wit — a real departure from the benchmark register, not a small one. Also worth flagging under the new pacing-distribution risk: the ending is famously divisive among King readers, with a common complaint that it deflates rather than pays off the 800-page buildup with Sadie. Not lowering the prediction for this — the discovery-engine mechanics are the strongest part of the pitch — but worth going in aware of it.
-
------
-
 ## Tier 2 — Strong Recommendation
 
 -----
@@ -685,6 +672,7 @@ intact but meaner. Prefer Audible; Hays is half the thesis.
 
 ## Already Read / Removed from Queue
 
+- 11/22/63 — Stephen King. Read (Audible). Predicted 8-8.5 → actual 8. Landed at 8, at the bottom of its 8-8.5 predicted range.
 - Last Ride (Expeditionary Force #20) — Craig Alanson. Read (Audible). Predicted 6.5 → actual 6.5. Landed exactly on its 6.5/10 prediction.
 - Golden Son (Red Rising Book 2) — Pierce Brown. Read (Audible). Predicted 8 → actual 7. Landed 7/10 vs predicted 8 — missed by a point, space battles underwhelmed.
 - Red Rising — Pierce Brown. Read (Audible). Predicted 6.5–7.5 → actual 7.5. Landed 7.5/10, at the top of its 6.5–7.5 predicted range.
